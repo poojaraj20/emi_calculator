@@ -1,0 +1,53 @@
+    <h3 class="p-5">Welcome To Dashboard</h3>
+<div class="container d-flex justify-content-around p-5">
+
+    <img src="https://thumbs.dreamstime.com/b/businesspeople-calculator-banking-accountant-finance-business-flat-vector-illustration-91955592.jpg" width="600px" alt="">
+    <div class="row">
+        <div class="col p-5">
+            <div class="row g-2">
+  <div class="col-md">
+    <h4 class="text-center">Emi Calculator💷</h4>
+    <div class="form-floating">
+      <input type="number"  [(ngModel)]="loanAmount"class="form-control" id="floatingInputGrid" placeholder="" value="">
+      <label for="floatingInputGrid">Loan Amount</label>
+    </div>
+  </div>
+  <div class="row g-2">
+  <div class="col-md">
+    <div class="form-floating">
+      <input type="number" [(ngModel)]="interestRate" class="form-control" id="floatingInputGrid" placeholder="" value="">
+      <label for="floatingInputGrid">Interest Rate
+      </label>
+    </div>
+  </div>
+  <div class="row g-2">
+  <div class="col-md">
+    <div class="form-floating">
+      <input type="number" [(ngModel)]="tenure" class="form-control" id="floatingInputGrid" placeholder="" value="">
+      <label for="floatingInputGrid">Tenure</label>
+      <button class="btn btn-primary m-4 text-center" (click)="calculate()">Calculate</button>
+     <a href=""><button class="btn btn-danger m-4 " >Logout</button></a> 
+    </div>
+  </div>
+            
+            
+        </div>
+    </div>
+
+
+    </div>
+
+</div>
+</div>
+</div>
+<!-- Results on right -->
+<div class="col-md-12 d-flex justify-content-center" *ngIf="showResult">
+  <div class="shadow p-4 rounded bg-warning text-white" style="width: 400px;">
+    <h4 class="text-center">Result</h4>
+    <p class="text-center"><strong>Monthly EMI 💶:</strong> {{ monthlyEMI }}</p>
+    <p class="text-center"><strong>Total Payment 📈:</strong> {{ totalPayment }}</p>
+    <p class="text-center"><strong>Total Interest 📝:</strong> {{ totalInterest }}</p>
+  </div>
+</div>
+<br><br>
+

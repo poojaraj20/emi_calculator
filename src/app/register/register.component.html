@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="row p-5 ">
+    <div class="col-4"></div>
+    <div class="col-4 shadow-lg rounded">
+        <h1 class="text-center mt-5">Register 
+          <img src="https://tse2.mm.bing.net/th/id/OIP.TtDhjYLKsZUf7nf39mYxwwHaHa?w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3" width="200px" alt="">
+        </h1>
+       
+        <div class="form-floating mb-3">
+          <input type="text" class="form-control" id="floatingInput" placeholder="name" [(ngModel)]="name">
+          <label for="floatingInput">Name</label>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" [(ngModel)]="email">
+          <label for="floatingInput">Email address</label>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="floatingPassword" placeholder="Password" [(ngModel)]="password">
+          <label for="floatingPassword">Password</label>
+        </div>
+
+        <button class="btn btn-dark mt-3 w-100 mb-5" (click)="register()">Register</button>
+    </div>
+    <div class="col-4"></div>
+  </div>
+</div>

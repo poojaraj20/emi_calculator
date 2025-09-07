@@ -1,0 +1,26 @@
+<div class="container">
+  <div class="row p-5 ">
+    <div class="col-4"></div>
+    <div class="col-4 shadow-lg rounded">
+        <h1 class="text-center mt-5">Login 
+          <img src="https://tse1.mm.bing.net/th/id/OIP.vlG3sSKcA4qvJIeaO58Y5AAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" width="200px" alt="">
+        </h1>
+       
+        <div class="form-floating mb-3">
+          <input type="email" class="form-control" id="floatingInput" placeholder="name@example.com" [(ngModel)]="email">
+          <label for="floatingInput">Email address</label>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input type="password" class="form-control" id="floatingPassword" placeholder="Password" [(ngModel)]="password">
+          <label for="floatingPassword">Password</label>
+
+          <button class="btn btn-dark mt-3 w-100 mb-4" (click)="login()">Login</button>
+          <p class="text-center">New User......? 
+            <a href="/register" style="text-decoration: none" class="text-dark">Register</a>
+          </p>
+        </div>
+    </div>
+    <div class="col-4"></div>
+  </div>
+</div>
